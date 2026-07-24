@@ -30,7 +30,7 @@ HELP_PAGES = [
     (
         "<b>Kick Inactive Members:</b>\n\n"
         "Kick incative members from your group. Add me as an admin in your group "
-        "with ban users permission &amp; send the <pre>/inkick command with required arguments "
+        "with ban users permission &amp; send the /inkick command with required arguments "
         "and I will kick members from your group based on the status you provide.\n\n"
         "Use /instatus <b>first</b> to check current status of chat members.\n\n"
         "See next page for command information &amp; usage."
